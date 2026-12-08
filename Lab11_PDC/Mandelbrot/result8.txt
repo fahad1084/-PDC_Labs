@@ -1,0 +1,23 @@
+Mandelbrot 1200x900  max_iter=2000  threads=8  chunk=4 rows  ProcessorCount=8  (best of 3 runs)
+serial time=1544.59 ms  row cost: top=0.012 ms  middle=4.094 ms  bottom=0.005 ms
+
+[static] worker 0: units=   1 rows= 113  finish=    27.80 ms
+[static] worker 1: units=   1 rows= 113  finish=   183.19 ms
+[static] worker 2: units=   1 rows= 113  finish=   355.50 ms
+[static] worker 3: units=   1 rows= 113  finish=   468.59 ms
+[static] worker 4: units=   1 rows= 113  finish=   347.47 ms
+[static] worker 5: units=   1 rows= 113  finish=   171.59 ms
+[static] worker 6: units=   1 rows= 113  finish=    24.13 ms
+[static] worker 7: units=   1 rows= 109  finish=     5.93 ms
+static   wall=   468.70 ms  imbalance= 78.99  wasted=  2164.51 ms  efficiency=  41.2 %  correct=YES
+
+[dynamic] worker 0: units=  35 rows= 140  finish=   210.16 ms
+[dynamic] worker 1: units=  32 rows= 128  finish=   210.19 ms
+[dynamic] worker 2: units=  28 rows= 112  finish=   210.15 ms
+[dynamic] worker 3: units=  29 rows= 116  finish=   210.14 ms
+[dynamic] worker 4: units=  27 rows= 108  finish=   210.16 ms
+[dynamic] worker 5: units=  24 rows=  96  finish=   210.16 ms
+[dynamic] worker 6: units=  25 rows= 100  finish=   210.19 ms
+[dynamic] worker 7: units=  25 rows= 100  finish=   210.17 ms
+dynamic  wall=   210.36 ms  imbalance=  1.00  wasted=     0.21 ms  efficiency=  91.8 %  correct=YES
+
